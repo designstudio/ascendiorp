@@ -1,43 +1,81 @@
 ---
 title: Departamento de Mistérios
 ---
-O Departamento de Mistérios constitui uma das instituições mais reservadas do Ministério da Magia, dedicada à investigação dos fenômenos que ultrapassam os limites do conhecimento mágico convencional.
+O Departamento de Mistérios constitui uma das instituições mais reservadas do Ministério da Magia, sendo responsável pelo estudo dos fenômenos extraordinários, investigação dos conhecimentos desconhecidos e contenção de acontecimentos mágicos que possam ameaçar a comunidade bruxa.
 
-Seus integrantes trabalham na compreensão das forças desconhecidas da magia, dos acontecimentos extraordinários e dos conhecimentos cuja divulgação indiscriminada possa representar riscos à comunidade bruxa.
+Sua atuação compreende tanto a pesquisa dos fundamentos da magia quanto a prevenção e resposta a incidentes de natureza excepcional.
 
 ## Competências
 
 - Investigar fenômenos mágicos extraordinários;
-- Estudar manifestações mágicas de origem desconhecida;
-- Desenvolver pesquisas relacionadas aos fundamentos da magia;
-- Examinar artefatos e ocorrências de natureza excepcional;
-- Preservar conhecimentos e registros de natureza reservada;
-- Elaborar pareceres técnicos sobre fenômenos incomuns;
-- Auxiliar o Ministério na compreensão de ameaças mágicas extraordinárias;
-- Conduzir pesquisas autorizadas pelo Gabinete Ministerial.
+- Desenvolver pesquisas de natureza reservada;
+- Examinar artefatos e manifestações mágicas desconhecidas;
+- Conter acidentes e catástrofes mágicas;
+- Preservar o sigilo da comunidade bruxa;
+- Coordenar intervenções autorizadas em memórias;
+- Auxiliar o Ministério em situações de emergência;
+- Preservar documentos e conhecimentos classificados.
 
-## Os Inomináveis
+## Divisão dos Inomináveis
 
-Os pesquisadores e agentes especializados do Departamento de Mistérios são conhecidos como Inomináveis.
+Responsável pelas pesquisas e investigações relacionadas aos conhecimentos mais complexos e reservados da magia.
 
-Em razão da natureza de suas atribuições, seus trabalhos poderão estar sujeitos a regimes especiais de confidencialidade, sendo vedada a divulgação não autorizada de informações, descobertas e documentos classificados.
+Seus integrantes, conhecidos como Inomináveis, atuam na compreensão de fenômenos extraordinários, artefatos desconhecidos e acontecimentos cuja natureza ultrapasse os conhecimentos mágicos convencionais.
+
+### Atribuições
+
+- Pesquisa de fenômenos mágicos;
+- Investigação de manifestações desconhecidas;
+- Análise de artefatos extraordinários;
+- Elaboração de pareceres especializados;
+- Preservação de conhecimentos reservados;
+- Condução de pesquisas autorizadas pelo Ministério.
+
+## Divisão de Acidentes e Catástrofes Mágicas
+
+Responsável pela prevenção, contenção e reparação de incidentes decorrentes do uso da magia.
+
+### Atribuições
+
+- Conter feitiços e encantamentos descontrolados;
+- Investigar as causas de acidentes mágicos;
+- Atuar em situações de emergência;
+- Coordenar operações de contenção;
+- Auxiliar na evacuação de áreas afetadas;
+- Promover a reparação dos danos decorrentes de incidentes mágicos.
+
+## Quartel-General dos Obliviadores
+
+Unidade especializada na preservação do sigilo mágico mediante intervenções autorizadas em memórias.
+
+### Atribuições
+
+- Identificar situações de exposição indevida da magia;
+- Preservar o segredo perante a sociedade trouxa;
+- Realizar intervenções em memórias nas hipóteses legalmente autorizadas;
+- Elaborar medidas de contenção de incidentes;
+- Registrar as intervenções realizadas.
 
 ## Estrutura hierárquica
 
-- Chefe do Departamento de Mistérios;
-- Subchefe do Departamento de Mistérios;
-- Inominável.
+- Chefe do Departamento;
+- Subchefe do Departamento;
+- Coordenadores de Divisão;
+- Inomináveis;
+- Obliviadores;
+- Agentes de Contenção;
+- Pesquisadores e assistentes.
 
 ## Confidencialidade
 
-O acesso às dependências, documentos e atividades do Departamento de Mistérios poderá ser restrito conforme a natureza das pesquisas realizadas.
+O acesso às instalações, pesquisas, documentos e atividades reservadas dependerá de autorização legítima.
 
-Informações classificadas somente poderão ser compartilhadas com autoridades e indivíduos devidamente autorizados.
+A divulgação não autorizada de informações classificadas estará sujeita às disposições legais aplicáveis.
 
 ## Limites de autoridade
 
 O caráter reservado das atividades do Departamento não confere imunidade perante as leis mágicas.
 
-Pesquisas envolvendo práticas proibidas, experimentação ilícita, coerção ou danos injustificados a terceiros permanecerão sujeitas à legislação vigente.
+Intervenções em memórias não poderão ser utilizadas para vingança, coerção, favorecimento pessoal ou ocultação de crimes.
 
-Os Inomináveis não possuem autoridade policial ou judicial em razão de seu cargo, salvo quando expressamente investidos de competência prevista em lei.
+Os integrantes do Departamento não possuem autoridade policial ou judicial em razão de seus cargos.
