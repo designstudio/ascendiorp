@@ -1,53 +1,75 @@
 ---
-title: Departamento de Comércio e Economia Mágica
+title: Departamento do Tesouro e Comércio Mágico
 ---
-O Departamento de Comércio e Economia Mágica é responsável pela organização das atividades econômicas da comunidade bruxa, pela regulamentação dos estabelecimentos comerciais e pela promoção do desenvolvimento econômico dos territórios sujeitos à jurisdição ministerial.
+O Departamento do Tesouro e Comércio Mágico é responsável pela administração econômica ministerial, organização das atividades comerciais e promoção do desenvolvimento econômico da comunidade bruxa britânica.
 
-Sua atuação busca assegurar a estabilidade das relações comerciais, incentivar o exercício das profissões e preservar a integridade das transações realizadas na sociedade mágica.
+Sua atuação busca preservar a estabilidade das relações comerciais, incentivar o desenvolvimento dos empreendimentos e assegurar a regularidade das atividades econômicas.
 
 ## Competências
 
 - Regulamentar as atividades comerciais;
-- Conceder e registrar licenças de funcionamento;
-- Fiscalizar estabelecimentos comerciais;
-- Reconhecer atividades profissionais regulamentadas;
-- Estabelecer critérios para a abertura de empreendimentos;
+- Administrar o patrimônio ministerial;
 - Elaborar políticas de desenvolvimento econômico;
-- Fiscalizar práticas comerciais fraudulentas ou irregulares;
+- Conceder licenças comerciais;
+- Manter registros comerciais e patrimoniais;
+- Fiscalizar estabelecimentos;
 - Administrar taxas e tributos oficialmente instituídos;
-- Intermediar questões administrativas de natureza comercial;
-- Acompanhar a estabilidade econômica da comunidade bruxa.
+- Intermediar assuntos econômicos;
+- Manter relações institucionais com Gringotes.
 
-## Divisões internas
+## Secretaria de Comércio e Economia
 
-### Escritório de Licenciamento Comercial
+Responsável pelo planejamento econômico, acompanhamento das atividades comerciais e administração dos assuntos financeiros do Ministério.
 
-Responsável pela análise, concessão, renovação e registro das autorizações necessárias ao funcionamento das atividades comerciais regulamentadas.
+### Atribuições
 
-### Divisão de Fiscalização Econômica
+- Elaborar propostas de desenvolvimento econômico;
+- Administrar recursos e patrimônio ministerial;
+- Acompanhar as atividades comerciais;
+- Promover oportunidades de empreendedorismo;
+- Manter os registros comerciais e patrimoniais de sua competência.
 
-Responsável pela fiscalização dos estabelecimentos, identificação de irregularidades administrativas e acompanhamento do cumprimento das normas comerciais.
+## Secretaria de Licenciamento Comercial
 
-### Comissão de Desenvolvimento Econômico
+Responsável pela regularização dos empreendimentos e concessão das autorizações necessárias ao exercício das atividades comerciais regulamentadas.
 
-Responsável pela elaboração de propostas destinadas ao crescimento econômico, incentivo ao comércio e desenvolvimento de oportunidades profissionais.
+### Atribuições
+
+- Registrar estabelecimentos comerciais;
+- Analisar solicitações de licenciamento;
+- Conceder e renovar autorizações;
+- Manter os registros das licenças emitidas;
+- Administrar suspensões e revogações legalmente autorizadas.
+
+## Divisão de Fiscalização Econômica
+
+Responsável pela fiscalização das atividades comerciais e identificação de irregularidades econômicas.
+
+### Atribuições
+
+- Fiscalizar estabelecimentos comerciais;
+- Verificar a regularidade das licenças;
+- Identificar infrações administrativas;
+- Fiscalizar práticas comerciais irregulares;
+- Comunicar suspeitas de atividades criminosas às autoridades competentes.
 
 ## Estrutura hierárquica
 
 - Chefe do Departamento;
 - Subchefe do Departamento;
-- Inspetores Comerciais.
+- Secretários responsáveis;
+- Coordenador de Fiscalização;
+- Inspetores Comerciais;
+- Funcionários administrativos.
 
 ## Relação com Gringotes
 
-O Banco Gringotes constitui uma instituição bancária administrada por duendes, possuindo sua própria organização interna e exercendo suas atividades de maneira independente da estrutura administrativa ministerial.
+O Banco Gringotes constitui uma instituição bancária administrada por duendes, possuindo organização própria e independente da estrutura administrativa ministerial.
 
-As relações entre Gringotes e o Ministério da Magia serão conduzidas institucionalmente, respeitados os acordos e as disposições legais aplicáveis.
+As relações entre o Ministério e Gringotes serão conduzidas institucionalmente.
 
 ## Limites de autoridade
 
 Nenhuma cobrança, taxa ou penalidade financeira poderá ser instituída sem fundamento em ato ministerial regularmente publicado.
 
-O Departamento não possui competência para determinar confiscos patrimoniais arbitrários, apropriar-se de bens particulares ou impor condenações criminais.
-
-Suspeitas de fraude, corrupção ou outras atividades criminosas deverão ser encaminhadas ao Departamento de Execução das Leis da Magia.
+O Departamento não possui autoridade para realizar confiscos arbitrários, apropriar-se de bens particulares ou impor condenações criminais.
