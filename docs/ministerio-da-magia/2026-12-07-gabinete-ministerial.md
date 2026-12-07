@@ -33,3 +33,30 @@ O Chanceler é a segunda autoridade na hierarquia administrativa do Ministério,
 
 1. Ministro da Magia;
 2. Chanceler da Magia.
+
+## Wizengamot
+
+O Wizengamot constitui a mais elevada autoridade judicial da comunidade bruxa britânica, sendo presidido pelo Ministro da Magia e responsável pelo julgamento das matérias submetidas à sua competência.
+
+Sua atuação compreende a apreciação de acusações, análise de provas e testemunhos, julgamento de crimes gravíssimos e aplicação das penalidades previstas na legislação mágica.
+
+### Competências
+
+- Julgar crimes gravíssimos;
+- Apreciar processos submetidos à sua competência;
+- Examinar provas e testemunhos;
+- Assegurar o exercício da defesa;
+- Proferir decisões judiciais;
+- Apreciar recursos legalmente admitidos;
+- Determinar o cumprimento de condenações em Azkaban.
+
+### Composição
+
+- Ministro da Magia — Presidente do Wizengamot;
+- Chanceler da Magia — Presidente substituto;
+- Magistrados do Wizengamot;
+- Escrivão Judicial.
+
+Embora vinculado ao Gabinete Ministerial, o Wizengamot exerce função judicial, devendo observar os procedimentos, impedimentos e competências estabelecidos pela legislação mágica.
+
+Sua composição, funcionamento e procedimentos de julgamento serão regulamentados pelas disposições relativas ao processo judicial.
