@@ -110,3 +110,49 @@ V — Departamento de Regulamentação e Controle das Criaturas Mágicas.
 **Art. 36 —** A exposição acidental da magia não constituirá, por si só, infração criminal, devendo ser consideradas as circunstâncias, a intenção, a negligência e as consequências do ocorrido.
 
 **Art. 37 —** A violação do sigilo mágico estará sujeita às penalidades estabelecidas pelo Código Penal Mágico, considerando a gravidade da exposição e os riscos decorrentes para a comunidade bruxa.
+
+## DECRETO Nº 004 — MAGIA, DUELOS E PRÁTICAS PROIBIDAS
+
+**Art. 38 —** É vedado o emprego da magia com a finalidade de agredir, ameaçar, intimidar, constranger, humilhar ou privar injustificadamente terceiros de sua liberdade.
+
+**Art. 39 —** A prática de duelos mágicos consensuais é permitida, desde que respeitadas as condições de segurança, os limites estabelecidos entre os participantes e as demais disposições da legislação vigente.
+
+**Art. 40 —** O consentimento para a realização de um duelo não autoriza a prática de tortura, homicídio, utilização de Maldições Imperdoáveis ou outras práticas expressamente proibidas.
+
+**Art. 41 —** É reconhecido o direito à legítima defesa própria ou de terceiros diante de agressão injusta, atual ou iminente, desde que os meios empregados sejam proporcionais à ameaça enfrentada.
+
+**Art. 42 —** Cessada a ameaça, deverá cessar igualmente o emprego da força defensiva. A continuidade injustificada das agressões poderá constituir infração às leis mágicas.
+
+**Art. 43 —** São expressamente proibidas as três Maldições Imperdoáveis:
+
+I — Imperio, destinada à submissão da vontade de terceiros;
+
+II — Crucio, destinada à imposição de sofrimento mediante tortura mágica;
+
+III — Avada Kedavra, destinada à supressão da vida.
+
+**Art. 44 —** A proibição das Maldições Imperdoáveis aplica-se a todos os bruxos, incluindo autoridades ministeriais, aurores, professores e demais indivíduos sujeitos à jurisdição ministerial.
+
+**Art. 45 —** Constituem práticas mágicas gravíssimas:
+
+I — A criação de Horcruxes;
+
+II — A criação de Inferi para fins criminosos;
+
+III — A realização de sacrifícios humanos;
+
+IV — A prática de tortura ritualística;
+
+V — A utilização das Maldições Imperdoáveis.
+
+**Art. 46 —** O estudo teórico das Artes das Trevas, quando destinado à pesquisa, ao conhecimento acadêmico ou ao desenvolvimento de métodos defensivos, não constitui, por si só, infração criminal.
+
+**Art. 47 —** A finalidade acadêmica, científica, religiosa ou ritualística não constitui justificativa para a execução de práticas mágicas expressamente proibidas.
+
+**Art. 48 —** O emprego de magia de elevado potencial destrutivo deverá observar as circunstâncias, os riscos envolvidos e a necessidade de sua utilização, sendo vedada a exposição injustificada de terceiros ao perigo.
+
+**Art. 49 —** O emprego de feitiços de contenção, imobilização ou restrição da liberdade somente será admitido em situações de legítima defesa, atividades consensuais, exercícios supervisionados ou no exercício de competência legalmente atribuída.
+
+**Art. 50 —** A utilização de magia em atividades pedagógicas, treinamentos, pesquisas autorizadas e competições não dispensa seus praticantes do cumprimento das leis mágicas.
+
+**Art. 51 —** As infrações previstas neste decreto estarão sujeitas às penalidades estabelecidas pelo Código Penal Mágico, consideradas a intenção, as circunstâncias, os danos causados e a gravidade da conduta.
