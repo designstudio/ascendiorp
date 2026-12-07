@@ -1,54 +1,82 @@
 ---
-title: Departamento de Registros e Identificação Mágica
+title: Departamento de Regulamentação e Controle das Criaturas Mágicas
 ---
-O Departamento de Registros e Identificação Mágica é responsável pela documentação oficial da comunidade bruxa, pela preservação dos registros civis e pela identificação dos indivíduos, famílias e organizações reconhecidos perante o Ministério da Magia.
+O Departamento de Regulamentação e Controle das Criaturas Mágicas é responsável pelo estudo, classificação, acompanhamento e conservação das criaturas que habitam o mundo mágico.
 
-Sua atuação assegura a legitimidade dos documentos oficiais e a manutenção das informações necessárias à administração da sociedade bruxa.
+Sua atuação busca ampliar o conhecimento acerca das espécies mágicas, compreender seus comportamentos e preservar o equilíbrio entre as criaturas e a comunidade bruxa.
 
 ## Competências
 
-- Manter os registros de identificação dos bruxos;
-- Emitir e atualizar documentos oficiais;
-- Registrar nascimentos e falecimentos comunicados ao Ministério;
-- Manter registros familiares;
-- Registrar organizações oficialmente reconhecidas;
-- Manter os cadastros de animagos;
-- Registrar qualificações, habilitações e autorizações comunicadas pelos departamentos competentes;
-- Verificar a autenticidade de documentos ministeriais;
-- Preservar arquivos históricos e registros civis;
-- Auxiliar autoridades competentes na identificação de indivíduos.
+- Estudar as espécies mágicas;
+- Identificar e classificar criaturas;
+- Acompanhar populações e habitats;
+- Desenvolver pesquisas sobre comportamentos e características mágicas;
+- Promover iniciativas de conservação;
+- Auxiliar na identificação de ameaças relacionadas às criaturas;
+- Elaborar orientações de segurança;
+- Acompanhar ocorrências envolvendo seres, animais e espíritos;
+- Cooperar com os demais departamentos em situações de risco.
 
-## Divisões internas
+## Divisão de Animais
 
-### Escritório de Registro Civil Bruxo
+Responsável pelo estudo e acompanhamento das criaturas classificadas como animais mágicos.
 
-Responsável pela identificação dos indivíduos, emissão de documentos e manutenção dos registros civis da comunidade bruxa.
+### Atribuições
 
-### Escritório de Linhagens e Famílias
+- Identificar e catalogar espécies;
+- Estudar comportamentos e habitats;
+- Avaliar características e riscos;
+- Acompanhar ocorrências envolvendo animais mágicos;
+- Promover conhecimentos sobre o manejo das espécies.
 
-Responsável pelo registro das famílias bruxas, preservação de informações genealógicas e documentação dos reconhecimentos familiares oficialmente estabelecidos.
+## Divisão de Seres
 
-### Escritório de Registros Especiais
+Responsável pelo estudo, acompanhamento e relações institucionais com as entidades classificadas como seres mágicos.
 
-Responsável pela manutenção dos cadastros de animagos, organizações reconhecidas, habilitações extraordinárias e demais registros exigidos pela legislação.
+### Atribuições
 
-### Arquivo Central Ministerial
+- Estudar povos e entidades mágicas;
+- Preservar registros históricos e conhecimentos sobre suas características;
+- Acompanhar acontecimentos envolvendo seres mágicos;
+- Intermediar assuntos institucionais quando autorizada pelo Ministério.
 
-Responsável pela conservação dos documentos civis, registros históricos e informações oficiais de identificação.
+## Divisão de Espíritos
+
+Responsável pelo estudo e acompanhamento das manifestações espirituais reconhecidas pela comunidade bruxa.
+
+### Atribuições
+
+- Identificar manifestações espirituais;
+- Estudar fantasmas e outras entidades de natureza espiritual;
+- Acompanhar ocorrências relacionadas aos espíritos;
+- Cooperar com o Departamento de Mistérios quando necessário.
+
+## Divisão de Proteção e Conservação das Criaturas Mágicas
+
+Responsável pelo desenvolvimento de iniciativas destinadas à preservação das espécies e de seus habitats.
+
+### Atribuições
+
+- Acompanhar espécies ameaçadas;
+- Desenvolver iniciativas de conservação;
+- Promover estudos sobre habitats naturais;
+- Auxiliar no resgate de criaturas em situações de risco;
+- Identificar ameaças à preservação das espécies mágicas.
 
 ## Estrutura hierárquica
 
 - Chefe do Departamento;
-- Oficiais de Registro.
-
-## Autenticidade documental
-
-A adulteração, falsificação, ocultação ou utilização fraudulenta de documentos oficiais será comunicada às autoridades competentes para investigação.
-
-Nenhum registro familiar ou reconhecimento de linhagem conferirá, por si só, imunidade ou privilégios perante as leis mágicas.
+- Subchefe do Departamento;
+- Coordenadores de Divisão;
+- Magizoologistas;
+- Pesquisadores;
+- Agentes de Conservação;
+- Assistentes.
 
 ## Limites de autoridade
 
-O Departamento exerce funções administrativas e documentais, não possuindo competência para realizar detenções, condenações ou investigações criminais independentes.
+A criação do Departamento não implica autorização irrestrita para regulamentar a posse, criação, aquisição ou comercialização de criaturas mágicas.
 
-O acesso a documentos de natureza reservada dependerá de autorização legítima, observadas as competências das autoridades ministeriais.
+Eventuais restrições, licenças e obrigações dependerão de regulamentação ministerial específica.
+
+O Departamento não possui autoridade policial ou judicial em razão de suas atribuições.
