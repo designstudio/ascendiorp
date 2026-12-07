@@ -92,3 +92,21 @@ V — Departamento de Regulamentação e Controle das Criaturas Mágicas.
 **Art. 28 —** A organização interna dos departamentos, suas subdivisões, cargos e procedimentos será estabelecida mediante regulamentação ministerial própria.
 
 **Art. 29 —** A criação, reorganização ou extinção de departamentos ministeriais será formalizada mediante decreto oficial, observadas as necessidades da comunidade bruxa.
+
+## DECRETO Nº 003 — SIGILO MÁGICO E PROTEÇÃO DE TROUXAS
+
+**Art. 30 —** É expressamente proibida a revelação deliberada da existência da sociedade bruxa, de suas instituições ou práticas mágicas a trouxas não autorizados, em observância ao Estatuto Internacional de Sigilo em Magia.
+
+**Art. 31 —** É vedada a utilização da magia perante trouxas quando esta puder comprometer o sigilo mágico, bem como seu emprego para exploração, intimidação, coerção ou dano deliberado.
+
+**Art. 32 —** O emprego de magia perante trouxas poderá ser justificado em situações de legítima defesa, perigo iminente ou necessidade de preservação da vida, devendo o ocorrido ser comunicado às autoridades ministeriais competentes.
+
+**Art. 33 —** Toda exposição indevida do mundo mágico deverá ser comunicada ao Departamento de Mistérios, responsável pela avaliação do ocorrido e pela adoção das medidas necessárias à preservação do sigilo.
+
+**Art. 34 —** A alteração ou supressão de memórias destinadas à preservação do sigilo mágico será realizada exclusivamente por Obliviadores devidamente autorizados pelo Ministério da Magia.
+
+**Art. 35 —** É expressamente proibida a utilização de tortura, violência injustificada ou homicídio como instrumento de preservação do sigilo mágico.
+
+**Art. 36 —** A exposição acidental da magia não constituirá, por si só, infração criminal, devendo ser consideradas as circunstâncias, a intenção, a negligência e as consequências do ocorrido.
+
+**Art. 37 —** A violação do sigilo mágico estará sujeita às penalidades estabelecidas pelo Código Penal Mágico, considerando a gravidade da exposição e os riscos decorrentes para a comunidade bruxa.
