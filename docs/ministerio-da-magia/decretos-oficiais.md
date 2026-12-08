@@ -541,7 +541,7 @@ II — Multa;
 
 III — Reparação de danos;
 
-IV — Prestação de serviços autorizados;
+IV — Prestação de serviços, quando instituída mediante regulamentação ministerial específica;
 
 V — Suspensão ou revogação de licenças;
 
