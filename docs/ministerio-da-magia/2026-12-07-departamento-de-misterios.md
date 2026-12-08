@@ -56,15 +56,23 @@ Unidade especializada na preservação do sigilo mágico mediante intervenções
 - Elaborar medidas de contenção de incidentes;
 - Registrar as intervenções realizadas.
 
-## Estrutura hierárquica
+## Estrutura Hierárquica
 
-- Chefe do Departamento;
-- Subchefe do Departamento;
-- Coordenadores de Divisão;
-- Inomináveis;
-- Obliviadores;
-- Agentes de Contenção;
-- Pesquisadores e assistentes.
+**Chefe do Departamento**
+
+Responsável pela direção do Departamento de Mistérios, coordenação das pesquisas, supervisão das operações e administração das informações reservadas.
+
+**Subchefe do Departamento**
+
+Responsável por auxiliar a chefia, acompanhar as atividades do Departamento e assumir sua direção durante eventuais impedimentos.
+
+**Inominável**
+
+Especialista responsável pela investigação de fenômenos extraordinários, conhecimentos reservados, artefatos mágicos e operações de natureza sigilosa.
+
+**Pesquisador**
+
+Responsável pelo desenvolvimento de estudos, análises e investigações mágicas, auxiliando nas atividades científicas e operacionais do Departamento.
 
 ## Confidencialidade
 
