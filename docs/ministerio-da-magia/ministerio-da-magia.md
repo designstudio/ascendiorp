@@ -110,7 +110,7 @@ O Wizengamot constitui a mais elevada autoridade judicial da comunidade bruxa br
 - Determinar condenações à prisão em Azkaban;
 - Julgar obrigatoriamente os casos sujeitos à prisão perpétua ou pena capital.
 
-A prisão temporária em Azkaban poderá ser determinada pelo Chefe dos Aurores, pelo Chanceler ou pelo Ministro da Magia, observadas as disposições do Código Penal Mágico.
+O julgamento de crimes gravíssimos e a determinação de condenações à prisão em Azkaban constituem competências exclusivas do Wizengamot, independentemente da duração ou natureza da penalidade.
 
 ### Composição
 
