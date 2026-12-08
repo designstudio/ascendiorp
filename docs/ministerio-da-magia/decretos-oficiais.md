@@ -87,7 +87,9 @@ Parágrafo único — No Departamento de Execução das Leis da Magia, a chefia 
 
 **Art. 25 —** Na ausência ou impedimento do Ministro da Magia, a presidência do Wizengamot será exercida pelo Chanceler ou por autoridade devidamente designada.
 
-**Art. 26 —** Nenhuma autoridade poderá exercer função de julgamento em causa na qual possua interesse pessoal direto ou tenha participado como investigador ou acusador.
+**Art. 26 —** Nenhuma autoridade poderá apreciar causa na qual possua interesse pessoal, familiar ou econômico direto.
+
+A participação em investigação ou acusação impede o exercício da função de julgador no Wizengamot, não impedindo a aplicação direta de penalidades pelos aurores nas hipóteses autorizadas pelo Código Penal Mágico.
 
 **Art. 27 —** As autoridades e os funcionários ministeriais exercerão suas atribuições dentro dos limites de suas competências, não constituindo a posição hierárquica autorização para o exercício de funções pertencentes a outro departamento.
 
@@ -497,7 +499,7 @@ VI — Proclamação da decisão.
 
 **Art. 140 —** Famílias, organizações ou instituições oficialmente reconhecidas poderão, mediante autorização da presidência, indicar representantes para manifestação em matérias de interesse pertinente, sem que tal participação lhes confira automaticamente direito de voto ou autoridade judicial.
 
-**Art. 141 —** Nenhuma autoridade poderá exercer função de julgamento em causa na qual possua interesse pessoal, familiar ou econômico direto, ou tenha participado como investigador ou acusador.
+**Art. 141 —** Nenhuma autoridade poderá integrar o julgamento do Wizengamot em causa na qual possua interesse pessoal, familiar ou econômico direto, ou tenha participado como investigador ou acusador.
 
 **Art. 142 —** As decisões judiciais deverão ser fundamentadas nos fatos, nas provas apresentadas e nas disposições legais aplicáveis.
 
@@ -861,7 +863,7 @@ VI — Auxiliar conscientemente ações destinadas à tomada violenta e ilícita
 
 **Art. 231 —** Os funcionários acusados de traição poderão ser afastados cautelarmente de suas funções, mediante determinação da autoridade competente, sem que tal medida constitua condenação antecipada.
 
-**Art. 232 —** Os crimes de alta traição classificados como gravíssimos serão apreciados pelas autoridades competentes, conforme as penalidades estabelecidas pelo Código Penal Mágico.
+**Art. 232 —** Os crimes de alta traição classificados como gravíssimos serão obrigatoriamente submetidos ao julgamento do Wizengamot, observadas as penalidades estabelecidas pelo Código Penal Mágico.
 
 Parágrafo único — Quando houver possibilidade de aplicação de prisão perpétua ou pena capital, o julgamento será de competência obrigatória do Wizengamot.
 
