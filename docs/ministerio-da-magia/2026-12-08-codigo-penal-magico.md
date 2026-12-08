@@ -149,8 +149,8 @@ O Departamento de Regulamentação e Controle das Criaturas Mágicas poderá pre
 
 | Código | Crime | Descrição | Gravidade | Penalidade |
 | ------ | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------- |
-| CP-044 | Uso irregular de magia por menor | Utilizar magia em desacordo com normas legalmente estabelecidas, sem provocar perigo significativo. | Baixa | Advertência ou até 10 minutos, com comunicação à autoridade escolar quando aplicável. |
-| CP-045 | Magia perigosa de menor com risco concreto | Utilizar magia sem supervisão, fora das hipóteses legítimas, provocando perigo real a terceiros. | Grave | 10 a 30 minutos. |
+| CP-044 | Uso Irregular de Magia por Estudante | Utilizar magia em desacordo com normas legalmente estabelecidas, sem provocar perigo significativo. | Baixa | Advertência ou até 10 minutos, com comunicação à autoridade escolar quando aplicável. |
+| CP-045 | Prática Mágica Estudantil com Risco Concreto | Utilizar magia sem supervisão, fora das hipóteses legítimas, provocando perigo real a terceiros. | Grave | 10 a 30 minutos. |
 | CP-046 | Aliciamento coercitivo de estudantes | Coagir estudantes à prática de atividades criminosas ou submetê-los deliberadamente a perigo desnecessário. | Grave | 10 a 30 minutos. |
 | CP-047 | Exposição ilícita de estudantes ao sofrimento | Submeter estudantes deliberadamente a sofrimento ou violência injustificada no exercício de autoridade educacional. | Grave | 10 a 30 minutos, sem prejuízo de sanções funcionais. |
 
