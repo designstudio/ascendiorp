@@ -463,9 +463,9 @@ VI — Demais elementos cuja autenticidade possa ser demonstrada.
 
 ### Competências de Julgamento
 
-**Art. 132 —** Os aurores devidamente habilitados e as autoridades superiores competentes poderão aplicar as penalidades correspondentes aos crimes de baixa gravidade e graves, observadas as disposições do Código Penal Mágico.
+**Art. 132 —** As infrações de baixa gravidade poderão ser apreciadas diretamente por aurores devidamente habilitados, observadas as penalidades expressamente estabelecidas pelo Código Penal Mágico.
 
-**Art. 133 —** A autoridade responsável pela aplicação da penalidade responderá individualmente pela legalidade do enquadramento, pelas provas consideradas e pelas sanções impostas, podendo sofrer penalidades funcionais ou criminais em caso de irregularidade.
+**Art. 133 —** Os crimes graves serão apreciados pela chefia ou subchefia do Quartel-General dos Aurores, ou por autoridade superior competente, mediante análise dos fatos, das provas e da defesa apresentada.
 
 **Art. 134 —** Os crimes gravíssimos serão obrigatoriamente submetidos ao julgamento do Wizengamot, independentemente da natureza ou duração da penalidade prevista.
 
@@ -555,7 +555,7 @@ IX — Pena capital, nas hipóteses excepcionais expressamente previstas.
 
 **Art. 153 —** Crimes de baixa gravidade e crimes graves poderão resultar em multas, medidas corretivas, restrições e prisão nas dependências ministeriais, conforme as disposições do Código Penal Mágico.
 
-**Art. 154 —** A prisão em Azkaban será reservada exclusivamente aos condenados por crimes gravíssimos, mediante julgamento e decisão do Wizengamot, independentemente da duração da pena.
+**Art. 154 —** A prisão em Azkaban será reservada exclusivamente aos condenados por crimes gravíssimos, mediante julgamento e decisão do Wizengamot, independentemente da duração ou natureza da penalidade.
 
 § 1º — A prisão temporária em Azkaban poderá ser determinada pelo Chefe dos Aurores, pelo Chanceler da Magia ou pelo Ministro da Magia.
 
