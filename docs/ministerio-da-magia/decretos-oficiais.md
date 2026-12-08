@@ -105,7 +105,9 @@ Parágrafo único — No Departamento de Execução das Leis da Magia, a chefia 
 
 **Art. 33 —** Toda exposição indevida do mundo mágico deverá ser comunicada ao Departamento de Mistérios, responsável pela avaliação do ocorrido e pela adoção das medidas necessárias à preservação do sigilo.
 
-**Art. 34 —** A alteração ou supressão de memórias destinadas à preservação do sigilo mágico será realizada exclusivamente por Obliviadores devidamente autorizados pelo Ministério da Magia.
+**Art. 34 —** A alteração ou supressão de memórias destinada à preservação do sigilo mágico poderá ser realizada pelo Ministro da Magia, pelo Chanceler da Magia, pelos chefes de departamento e por integrantes expressamente autorizados pelo Ministério.
+
+Parágrafo único — As intervenções deverão restringir-se à finalidade que justificou sua realização, sendo vedada a manipulação de memórias para interesses particulares ou finalidades ilícitas.
 
 **Art. 35 —** É expressamente proibida a utilização de tortura, violência injustificada ou homicídio como instrumento de preservação do sigilo mágico.
 
@@ -167,7 +169,7 @@ V — A utilização das Maldições Imperdoáveis.
 
 **Art. 54 —** É proibida a utilização de poções amorosas, encantamentos coercivos ou quaisquer outros recursos mágicos com a finalidade de impor vínculos afetivos, manipular sentimentos ou obter vantagens mediante a supressão da vontade de terceiros.
 
-**Art. 55 —** A supressão, alteração ou inserção de memórias alheias somente poderá ser realizada por bruxos expressamente autorizados pelo Ministério da Magia, nas circunstâncias legalmente admitidas.
+**Art. 55 —** A supressão, alteração ou inserção de memórias alheias somente poderá ser realizada pelo Ministro da Magia, pelo Chanceler da Magia, pelos chefes de departamento ou por bruxos expressamente autorizados, nas circunstâncias legalmente admitidas.
 
 **Art. 56 —** É expressamente proibida a manipulação de memórias com a finalidade de:
 
@@ -181,7 +183,15 @@ IV — Obter vantagens pessoais, econômicas ou institucionais;
 
 V — Manipular a identidade ou a percepção de terceiros em benefício próprio.
 
-**Art. 57 —** As intervenções em memórias destinadas à preservação do sigilo mágico deverão ser realizadas por Obliviadores autorizados e registradas pelo Departamento de Mistérios.
+**Art. 57 —** O desligamento de funcionários ministeriais, independentemente de sua motivação, deverá ser acompanhado da supressão das memórias relacionadas a informações confidenciais, procedimentos reservados e conhecimentos institucionais protegidos.
+
+§ 1º — A intervenção será realizada pelo chefe do respectivo departamento, pelo Chanceler ou pelo Ministro da Magia.
+
+§ 2º — A supressão deverá restringir-se aos conhecimentos protegidos em razão da função anteriormente exercida.
+
+§ 3º — As intervenções destinadas à preservação do sigilo mágico ou institucional deverão ser devidamente registradas.
+
+§ 4º — A manipulação de memórias não poderá ser utilizada para ocultar infrações, destruir provas ou impedir investigações legítimas.
 
 **Art. 58 —** A prática da Legilimência não constitui, por si só, infração criminal, sendo vedada sua utilização para fins de coerção, chantagem, manipulação ou obtenção ilícita de informações.
 
@@ -201,7 +211,13 @@ III — Utilização de documentos falsificados;
 
 IV — Disfarces ou outros recursos destinados à usurpação de identidade.
 
-**Art. 63 —** A utilização de recursos mágicos para alteração da própria aparência não constitui, por si só, infração criminal, salvo quando destinada à prática de fraude, usurpação de identidade, obstrução da justiça ou outras condutas ilícitas.
+**Art. 63 —** É vedada a utilização de máscaras, capuzes, disfarces ou recursos mágicos com a finalidade deliberada de ocultar a identidade perante as autoridades ministeriais em espaços públicos.
+
+§ 1º — São ressalvadas as atividades festivas, pedagógicas, profissionais e operações ministeriais devidamente autorizadas.
+
+§ 2º — A utilização de vestimentas ou acessórios que não impeçam a identificação do indivíduo não constituirá, por si só, infração criminal.
+
+§ 3º — A recusa injustificada à identificação, mediante a utilização deliberada de recursos de ocultação, estará sujeita às penalidades previstas pelo Código Penal Mágico.
 
 **Art. 64 —** A produção e comercialização de poções e artefatos mágicos deverão observar as normas de segurança e regulamentações comerciais vigentes, sendo vedadas a fraude, a adulteração nociva e a circulação clandestina de itens expressamente proibidos ou restritos.
 
@@ -313,7 +329,9 @@ VI — Capturar indivíduos procurados pelas autoridades;
 
 VII — Proteger a comunidade bruxa diante de ameaças;
 
-VIII — Aplicar as penalidades expressamente autorizadas pela legislação.
+VIII — Aplicar as penalidades expressamente autorizadas pela legislação;
+
+IX — Exigir a identificação de indivíduos quando necessário ao exercício legítimo de suas atribuições;
 
 **Art. 92 —** Os recrutas exercerão suas atividades sob orientação e supervisão de aurores habilitados, observados os limites estabelecidos pela chefia.
 
@@ -323,7 +341,9 @@ VIII — Aplicar as penalidades expressamente autorizadas pela legislação.
 
 **Art. 94 —** As abordagens deverão possuir fundamento legítimo, decorrente de suspeita razoável, investigação em andamento, flagrante delito, determinação judicial ou necessidade de preservação da segurança pública.
 
-**Art. 95 —** Os aurores poderão solicitar a identificação de indivíduos quando necessário ao exercício legítimo de suas atribuições.
+**Art. 95 —** Os aurores poderão exigir a identificação de indivíduos quando necessário ao exercício legítimo de suas atribuições, inclusive mediante a retirada de máscaras, capuzes ou outros recursos que impeçam sua identificação.
+
+Parágrafo único — A recusa injustificada estará sujeita às penalidades previstas pelo Código Penal Mágico.
 
 **Art. 96 —** A realização de detenções dependerá de flagrante delito, ordem legalmente expedida ou outra hipótese expressamente admitida pela legislação.
 
@@ -447,9 +467,11 @@ VI — Demais elementos cuja autenticidade possa ser demonstrada.
 
 **Art. 133 —** Os crimes graves serão apreciados pela chefia ou subchefia do Quartel-General dos Aurores, ou por autoridade superior competente, mediante análise dos fatos, das provas e da defesa apresentada.
 
-**Art. 134 —** Os crimes gravíssimos serão obrigatoriamente submetidos ao julgamento do Wizengamot, não podendo os aurores determinar unilateralmente condenação à prisão de Azkaban.
+**Art. 134 —** Os crimes gravíssimos sujeitos à prisão temporária em Azkaban poderão ser apreciados pelo Chefe dos Aurores, pelo Chanceler da Magia ou pelo Ministro da Magia, mediante análise dos fatos, das provas e da defesa apresentada.
 
-**Art. 135 —** Na impossibilidade de atuação da autoridade ordinariamente competente, o Ministro da Magia poderá designar outra autoridade habilitada, respeitados os impedimentos legais.
+Parágrafo único — Os crimes cuja penalidade envolva prisão perpétua ou pena capital deverão ser obrigatoriamente submetidos ao julgamento do Wizengamot.
+
+**Art. 135 —** Na impossibilidade de atuação da autoridade ordinariamente competente, o procedimento deverá ser encaminhado à autoridade superior habilitada, respeitados os impedimentos legais.
 
 ### Wizengamot
 
@@ -469,7 +491,7 @@ V — Deliberação judicial;
 
 VI — Proclamação da decisão.
 
-**Art. 138 —** O julgamento dos crimes gravíssimos será conduzido de maneira colegiada, mediante composição regularmente constituída pela presidência do Wizengamot.
+**Art. 138 —** Os julgamentos de competência obrigatória do Wizengamot serão conduzidos de maneira colegiada, mediante composição regularmente constituída pela presidência do tribunal.
 
 **Art. 139 —** O presidente do Wizengamot será responsável pela condução das sessões, preservação da ordem, observância dos procedimentos legais e proclamação das decisões.
 
@@ -533,9 +555,13 @@ IX — Pena capital, nas hipóteses excepcionais expressamente previstas.
 
 **Art. 153 —** Crimes de baixa gravidade e crimes graves poderão resultar em multas, medidas corretivas, restrições e prisão nas dependências ministeriais, conforme as disposições do Código Penal Mágico.
 
-**Art. 154 —** A prisão em Azkaban será reservada exclusivamente aos condenados por crimes gravíssimos, mediante decisão do Wizengamot.
+**Art. 154 —** A prisão em Azkaban será reservada exclusivamente aos condenados por crimes gravíssimos.
 
-**Art. 155 —** Nenhuma autoridade poderá determinar o encaminhamento de um indivíduo à prisão de Azkaban sem a condenação judicial correspondente.
+§ 1º — A prisão temporária em Azkaban poderá ser determinada pelo Chefe dos Aurores, pelo Chanceler da Magia ou pelo Ministro da Magia.
+
+§ 2º — A prisão perpétua dependerá obrigatoriamente de julgamento e decisão do Wizengamot.
+
+**Art. 155 —** Nenhum indivíduo poderá ser encaminhado à prisão de Azkaban sem condenação fundamentada, devidamente registrada e determinada por autoridade legalmente competente.
 
 ### Critérios de Aplicação
 
@@ -593,9 +619,11 @@ V — A adoção voluntária de medidas destinadas a impedir consequências mais
 
 **Art. 162 —** O período de custódia cautelar deverá ser considerado no cumprimento da pena de prisão relativa à mesma infração.
 
-**Art. 163 —** A ausência de recursos financeiros poderá ensejar a substituição de multas por prestação de serviços, quando admitida pela legislação.
+**Art. 163 —** A impossibilidade de pagamento de multa deverá ser comunicada à autoridade responsável pela execução da penalidade, observadas as disposições estabelecidas em regulamentação ministerial própria.
 
-**Art. 164 —** A concessão de benefícios penais, redução de penas ou substituição de penalidades observará os critérios estabelecidos pelo Código Penal Mágico.
+**Art. 164 —** A concessão de benefícios penais, reduções de penas ou substituição de penalidades dependerá de regulamentação ministerial específica.
+
+Parágrafo único — Na ausência de regulamentação própria, não serão aplicadas reduções automáticas de pena, ressalvado o abatimento da custódia cautelar previsto nesta legislação.
 
 **Art. 165 —** A reparação dos danos comprovadamente provocados poderá ser determinada cumulativamente às demais penalidades.
 
@@ -606,6 +634,80 @@ V — A adoção voluntária de medidas destinadas a impedir consequências mais
 **Art. 167 —** É vedada a imposição automática ou unilateral da pena capital por qualquer autoridade ministerial.
 
 **Art. 168 —** As penalidades deverão respeitar os procedimentos, condições e limitações estabelecidos pela legislação vigente.
+
+## DECRETO Nº 010 — LICENÇAS, REGISTROS E PROTOCOLOS
+
+### Licenças e Autorizações
+
+**Art. 169 —** As atividades expressamente sujeitas à regulamentação ministerial dependerão de licença, habilitação ou autorização concedida pelo departamento competente.
+
+**Art. 170 —** Nenhuma atividade poderá ser submetida à exigência de licença ou autorização obrigatória sem fundamento em disposição legal ou regulamentação ministerial regularmente publicada.
+
+**Art. 171 —** As licenças, habilitações e autorizações deverão identificar seu titular, finalidade, abrangência, condições de utilização e prazo de validade, quando aplicável.
+
+**Art. 172 —** A concessão de licença ou autorização não dispensa seu titular do cumprimento das demais disposições da legislação mágica.
+
+**Art. 173 —** A suspensão ou revogação de licenças e autorizações dependerá de fundamento legal, devendo seus motivos ser registrados e comunicados ao titular.
+
+### Registros Oficiais
+
+**Art. 174 —** Compete ao Departamento de Execução das Leis da Magia, por meio da Secretaria de Registro Bruxo, administrar:
+
+I — Os registros de identificação civil;
+
+II — Os registros familiares e de linhagens;
+
+III — Os registros de nascimentos e falecimentos;
+
+IV — Os cadastros de organizações oficialmente reconhecidas;
+
+V — Os registros de Animagos;
+
+VI — Os demais registros civis exigidos pela legislação.
+
+**Art. 175 —** Compete ao Departamento de Execução das Leis da Magia, por meio da Secretaria de Registro de Transportes Mágicos, administrar as habilitações, licenças e autorizações relacionadas aos meios de transporte sujeitos à regulamentação ministerial.
+
+**Art. 176 —** Compete ao Departamento do Tesouro e Comércio Mágico administrar os registros comerciais, patrimoniais e licenças de funcionamento dos estabelecimentos sujeitos à regulamentação.
+
+**Art. 177 —** Compete ao Departamento de Educação e Formação Mágica administrar as certificações e qualificações profissionais submetidas ao reconhecimento ministerial.
+
+**Art. 178 —** Compete ao Departamento de Regulamentação e Controle das Criaturas Mágicas manter os registros técnicos relativos à identificação, classificação e acompanhamento das espécies mágicas.
+
+**Art. 179 —** Os departamentos deverão comunicar ao Departamento de Execução das Leis da Magia as informações relativas às qualificações, habilitações e autorizações individuais cuja inclusão nos registros civis seja legalmente exigida.
+
+### Documentação e Fiscalização
+
+**Art. 180 —** É expressamente proibida a fabricação, adulteração, falsificação ou utilização fraudulenta de licenças, registros, certificados e documentos ministeriais.
+
+**Art. 181 —** As autoridades competentes poderão fiscalizar o cumprimento das obrigações administrativas relacionadas às suas atribuições.
+
+**Art. 182 —** A fiscalização administrativa confere autoridade funcional dentro dos limites do departamento responsável, não autorizando automaticamente a realização de detenções, investigações criminais ou aplicação de penalidades criminais.
+
+**Art. 183 —** Indícios de infrações criminais identificados durante procedimentos administrativos deverão ser encaminhados ao Departamento de Execução das Leis da Magia.
+
+### Protocolos de Emergência
+
+**Art. 184 —** Em situações de emergência mágica, deverão ser priorizadas:
+
+I — A preservação da vida;
+
+II — A contenção das ameaças;
+
+III — A proteção dos indivíduos expostos ao perigo;
+
+IV — A preservação do sigilo mágico;
+
+V — A comunicação às autoridades competentes.
+
+**Art. 185 —** O Departamento de Mistérios coordenará a contenção de acidentes, catástrofes e fenômenos mágicos extraordinários, podendo solicitar a cooperação dos demais departamentos.
+
+**Art. 186 —** O Departamento de Execução das Leis da Magia será responsável pela preservação da ordem pública, isolamento de áreas de risco e demais medidas de segurança relacionadas às emergências mágicas.
+
+**Art. 187 —** As medidas extraordinárias de proteção coletiva deverão possuir finalidade, abrangência e duração definidas, não autorizando a suspensão arbitrária das disposições constitucionais.
+
+**Art. 188 —** Os departamentos poderão estabelecer protocolos operacionais próprios, desde que compatíveis com suas competências e com a legislação vigente.
+
+---
 
 ## DECRETO Nº 011 — CONVIVÊNCIA E DISPOSIÇÕES GERAIS
 
@@ -629,11 +731,11 @@ V — A adoção voluntária de medidas destinadas a impedir consequências mais
 
 **Art. 196 —** É vedado submeter indivíduos sob custódia a tortura, violência injustificada, humilhação deliberada ou penalidades não autorizadas.
 
-**Art. 197 —** A colaboração voluntária, o cumprimento de serviços autorizados e a ausência de antecedentes poderão ensejar a concessão de benefícios penais, conforme os critérios previstos pelo Código Penal Mágico.
+**Art. 197 —** A concessão de benefícios penais dependerá de regulamentação ministerial específica, não sendo assegurada redução automática das penalidades em razão da ausência de antecedentes ou colaboração voluntária.
 
-**Art. 198 —** A impossibilidade comprovada de pagamento de multa poderá ensejar sua substituição por prestação de serviços autorizados, observadas as disposições legais aplicáveis.
+**Art. 198 —** A substituição de multas ou penas de prisão por prestação de serviços dependerá de regulamentação ministerial própria.
 
-**Art. 199 —** A autoridade responsável pelo cumprimento das penalidades deverá registrar o período de custódia, os benefícios concedidos e as demais informações relevantes à execução da pena.
+**Art. 199 —** A autoridade responsável pelo cumprimento das penalidades deverá registrar o período de custódia, a penalidade aplicada e as demais informações relevantes à execução da condenação.
 
 ### Vigência e Publicação
 
@@ -759,7 +861,9 @@ VI — Auxiliar conscientemente ações destinadas à tomada violenta e ilícita
 
 **Art. 231 —** Os funcionários acusados de traição poderão ser afastados cautelarmente de suas funções, mediante determinação da autoridade competente, sem que tal medida constitua condenação antecipada.
 
-**Art. 232 —** Os crimes de alta traição classificados como gravíssimos serão submetidos obrigatoriamente ao julgamento do Wizengamot.
+**Art. 232 —** Os crimes de alta traição classificados como gravíssimos serão apreciados pelas autoridades competentes, conforme as penalidades estabelecidas pelo Código Penal Mágico.
+
+Parágrafo único — Quando houver possibilidade de aplicação de prisão perpétua ou pena capital, o julgamento será de competência obrigatória do Wizengamot.
 
 **Art. 233 —** A violação dos compromissos funcionais poderá resultar em penalidades administrativas e criminais, conforme a natureza e a gravidade das condutas praticadas.
 
