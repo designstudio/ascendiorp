@@ -66,7 +66,19 @@ Responsável pela regulamentação, documentação e fiscalização dos meios de
 
 **Chefe dos Aurores**
 
-Responsável pela direção do Departamento de Execução das Leis da Magia, pelo comando dos aurores e pela supervisão das atividades operacionais e administrativas.
+Responsável pela direção do Departamento de Execução das Leis da Magia, comando dos aurores, supervisão das investigações e coordenação das atividades operacionais e administrativas.
+
+Compete à chefia:
+
+- Coordenar as operações dos aurores;
+- Supervisionar investigações e detenções;
+- Administrar as atividades de registro bruxo e transportes mágicos;
+- Aplicar penalidades previstas no Código Penal Mágico;
+- Determinar condenações temporárias em Azkaban;
+- Encaminhar ao Wizengamot os processos sujeitos à prisão perpétua ou pena capital;
+- Supervisionar a formação dos recrutas;
+- Preservar o sigilo das informações departamentais;
+- Realizar intervenções em memórias nas hipóteses autorizadas pela legislação.
 
 **Subchefe dos Aurores**
 
@@ -82,8 +94,14 @@ Integrante em formação, responsável por desenvolver as competências necessá
 
 ## Limites de autoridade
 
-Os funcionários das secretarias exercem funções administrativas e não possuem autoridade policial em razão de seus cargos.
+Os integrantes do Departamento de Execução das Leis da Magia possuem autoridade funcional conforme as atribuições de seus respectivos cargos.
+
+As atividades administrativas de registro bruxo e transportes mágicos serão conduzidas pelos integrantes designados pela chefia do Departamento.
 
 Os aurores deverão observar os limites de suas competências, a proporcionalidade das medidas empregadas e os procedimentos estabelecidos pela legislação.
 
-O encaminhamento de condenados à prisão de Azkaban será reservado exclusivamente aos crimes gravíssimos, mediante condenação judicial competente.
+O Chefe dos Aurores possui competência para determinar condenações à prisão temporária em Azkaban e aplicar as multas correspondentes aos crimes gravíssimos, conforme o Código Penal Mágico.
+
+A prisão perpétua e a pena capital dependerão obrigatoriamente de julgamento pelo Wizengamot.
+
+Os recrutas exercerão suas atividades sob supervisão, não possuindo autoridade para determinar penalidades de maneira independente.
