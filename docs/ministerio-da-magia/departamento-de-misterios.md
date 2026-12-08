@@ -87,6 +87,8 @@ A divulgação não autorizada de informações classificadas estará sujeita à
 
 O caráter reservado das atividades do Departamento não confere imunidade perante as leis mágicas.
 
+Seus integrantes possuem autoridade funcional para exercer atividades de pesquisa, investigação especializada, contenção de fenômenos mágicos e preservação do sigilo, dentro dos limites estabelecidos pela legislação.
+
 Intervenções em memórias não poderão ser utilizadas para vingança, coerção, favorecimento pessoal ou ocultação de crimes.
 
-Os integrantes do Departamento não possuem autoridade policial ou judicial em razão de seus cargos.
+A investigação de natureza criminal, a detenção de indivíduos e a aplicação de penalidades criminais competem às autoridades legalmente habilitadas.
