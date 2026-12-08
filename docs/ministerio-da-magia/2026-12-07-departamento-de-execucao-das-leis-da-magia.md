@@ -33,14 +33,6 @@ Seus integrantes são responsáveis pela proteção da comunidade bruxa, captura
 - Encaminhamento de processos criminais;
 - Aplicação das penalidades expressamente autorizadas pela legislação.
 
-### Hierarquia operacional
-
-1. Chefe dos Aurores;
-2. Subchefe dos Aurores;
-3. Auror Sênior;
-4. Auror;
-5. Recruta.
-
 ## Secretaria de Registro Bruxo
 
 Responsável pela identificação civil, documentação e manutenção dos registros oficiais da comunidade bruxa.
@@ -70,14 +62,23 @@ Responsável pela regulamentação, documentação e fiscalização dos meios de
 - Fiscalização dos transportes regulamentados;
 - Administração das restrições de deslocamento previstas em lei.
 
-## Estrutura hierárquica
+## Estrutura Hierárquica
 
-- Chefe do Departamento;
-- Subchefe do Departamento;
-- Chefia do Quartel-General dos Aurores;
-- Secretários responsáveis;
-- Agentes operacionais;
-- Funcionários administrativos.
+**Chefe dos Aurores**
+
+Responsável pela direção do Departamento de Execução das Leis da Magia, pelo comando dos aurores e pela supervisão das atividades operacionais e administrativas.
+
+**Subchefe dos Aurores**
+
+Responsável por auxiliar a chefia, supervisionar as operações e assumir o comando durante seus impedimentos.
+
+**Auror**
+
+Responsável pelas atividades de investigação, patrulhamento, segurança, abordagem, detenção e execução das leis mágicas.
+
+**Recruta**
+
+Integrante em formação, responsável por desenvolver as competências necessárias ao exercício da função de auror, sob supervisão de agentes habilitados.
 
 ## Limites de autoridade
 
