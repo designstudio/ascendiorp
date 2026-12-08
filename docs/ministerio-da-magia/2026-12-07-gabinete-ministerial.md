@@ -34,6 +34,10 @@ O Chanceler é a segunda autoridade na hierarquia administrativa do Ministério,
 1. Ministro da Magia;
 2. Chanceler da Magia.
 
+O Ministro da Magia exerce a autoridade máxima do governo bruxo, sendo auxiliado pelo Chanceler na administração ministerial e na coordenação dos departamentos.
+
+As atribuições administrativas, documentais e institucionais do Gabinete serão exercidas diretamente pelo Ministro e pelo Chanceler.
+
 ## Wizengamot
 
 O Wizengamot constitui a mais elevada autoridade judicial da comunidade bruxa britânica, sendo presidido pelo Ministro da Magia e responsável pelo julgamento das matérias submetidas à sua competência.
