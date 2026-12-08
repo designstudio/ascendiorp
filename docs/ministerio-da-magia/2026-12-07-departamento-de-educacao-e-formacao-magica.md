@@ -8,49 +8,9 @@ Sua finalidade é promover o conhecimento, a formação profissional e a prepara
 ## Competências
 
 - Manter relações institucionais com Hogwarts;
-- Promover iniciativas educacionais;
-- Desenvolver programas de formação profissional;
-- Organizar programas de estágio e aprendizagem;
-- Reconhecer qualificações profissionais;
-- Estabelecer critérios para certificações ministeriais;
+- Organizar programas de estágio;
 - Incentivar oportunidades profissionais;
 - Intermediar questões institucionais entre o Ministério e os estabelecimentos de ensino.
-
-## Secretaria de Relações Educacionais
-
-Responsável pela comunicação e cooperação institucional entre o Ministério e os estabelecimentos de ensino.
-
-### Atribuições
-
-- Manter relações institucionais com Hogwarts;
-- Promover iniciativas de cooperação educacional;
-- Intermediar assuntos administrativos;
-- Apoiar projetos educacionais;
-- Desenvolver oportunidades para estudantes.
-
-## Secretaria de Formação Profissional
-
-Responsável pelo desenvolvimento e reconhecimento de programas de preparação profissional destinados à comunidade bruxa.
-
-### Atribuições
-
-- Organizar programas de estágio;
-- Promover capacitações profissionais;
-- Desenvolver programas de aprendizagem;
-- Auxiliar na orientação profissional dos estudantes;
-- Incentivar a formação de bruxos adultos.
-
-## Comissão de Certificações Mágicas
-
-Responsável pela avaliação e reconhecimento das qualificações profissionais submetidas à regulamentação ministerial.
-
-### Atribuições
-
-- Estabelecer critérios de certificação;
-- Organizar avaliações profissionais;
-- Reconhecer formações regulamentadas;
-- Emitir certificações de sua competência;
-- Comunicar as qualificações reconhecidas à Secretaria de Registro Bruxo.
 
 ## Estrutura Hierárquica
 
