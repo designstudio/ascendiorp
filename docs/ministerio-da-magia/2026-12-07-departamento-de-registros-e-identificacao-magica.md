@@ -40,17 +40,6 @@ Responsável pelo estudo, acompanhamento e relações institucionais com as enti
 - Acompanhar acontecimentos envolvendo seres mágicos;
 - Intermediar assuntos institucionais quando autorizada pelo Ministério.
 
-## Divisão de Espíritos
-
-Responsável pelo estudo e acompanhamento das manifestações espirituais reconhecidas pela comunidade bruxa.
-
-### Atribuições
-
-- Identificar manifestações espirituais;
-- Estudar fantasmas e outras entidades de natureza espiritual;
-- Acompanhar ocorrências relacionadas aos espíritos;
-- Cooperar com o Departamento de Mistérios quando necessário.
-
 ## Divisão de Proteção e Conservação das Criaturas Mágicas
 
 Responsável pelo desenvolvimento de iniciativas destinadas à preservação das espécies e de seus habitats.
