@@ -44,17 +44,20 @@ Responsável pela prevenção, contenção e reparação de incidentes decorrent
 - Auxiliar na evacuação de áreas afetadas;
 - Promover a reparação dos danos decorrentes de incidentes mágicos.
 
-## Quartel-General dos Obliviadores
+## Preservação do Sigilo Mágico
 
-Unidade especializada na preservação do sigilo mágico mediante intervenções autorizadas em memórias.
+O Departamento de Mistérios é responsável pela identificação, avaliação e contenção de acontecimentos que possam comprometer o sigilo da comunidade bruxa.
 
 ### Atribuições
 
 - Identificar situações de exposição indevida da magia;
 - Preservar o segredo perante a sociedade trouxa;
-- Realizar intervenções em memórias nas hipóteses legalmente autorizadas;
-- Elaborar medidas de contenção de incidentes;
-- Registrar as intervenções realizadas.
+- Coordenar medidas de contenção de incidentes mágicos;
+- Avaliar a necessidade de intervenções em memórias;
+- Realizar intervenções autorizadas pela legislação;
+- Registrar os procedimentos realizados.
+
+A utilização de Obliviate não constitui competência exclusiva do Departamento de Mistérios, podendo ser realizada pelas demais autoridades ministeriais legalmente habilitadas.
 
 ## Estrutura Hierárquica
 
