@@ -12,6 +12,16 @@ Sua finalidade é promover o conhecimento, a formação profissional e a prepara
 - Incentivar oportunidades profissionais;
 - Intermediar questões institucionais entre o Ministério e os estabelecimentos de ensino.
 
+## Formação Escolar
+
+O ingresso em Hogwarts ocorre a partir dos dezoito anos completos, sendo a formação escolar constituída por três anos letivos.
+
+Durante esse período, os estudantes desenvolverão os conhecimentos mágicos necessários à sua formação e preparação para o exercício das profissões da comunidade bruxa.
+
+A partir do terceiro ano, os estudantes poderão ingressar em programas de estágio ministerial, conforme a disponibilidade dos departamentos e os requisitos estabelecidos pelo Ministério da Magia.
+
+O ingresso definitivo nas carreiras ministeriais dependerá da conclusão da formação escolar e do cumprimento dos requisitos exigidos para a função pretendida.
+
 ## Estrutura Hierárquica
 
 **Chefe do Departamento**
