@@ -102,15 +102,15 @@ O Wizengamot constitui a mais elevada autoridade judicial da comunidade bruxa br
 
 ### Competências
 
-- Julgar processos submetidos à sua competência;
+- Julgar todos os crimes gravíssimos;
 - Examinar acusações, provas e testemunhos;
 - Assegurar o exercício da defesa;
 - Proferir decisões judiciais;
 - Apreciar recursos e pedidos de revisão;
-- Determinar condenações à prisão em Azkaban;
-- Julgar obrigatoriamente os casos sujeitos à prisão perpétua ou pena capital.
+- Determinar condenações temporárias ou perpétuas à prisão em Azkaban;
+- Determinar a aplicação da pena capital nas hipóteses previstas pela legislação.
 
-O julgamento de crimes gravíssimos e a determinação de condenações à prisão em Azkaban constituem competências exclusivas do Wizengamot, independentemente da duração ou natureza da penalidade.
+O julgamento de crimes gravíssimos e a determinação de condenações à prisão em Azkaban constituem competências exclusivas do Wizengamot.
 
 ### Composição
 
