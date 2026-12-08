@@ -555,7 +555,7 @@ IX — Pena capital, nas hipóteses excepcionais expressamente previstas.
 
 **Art. 153 —** Crimes de baixa gravidade e crimes graves poderão resultar em multas, medidas corretivas, restrições e prisão nas dependências ministeriais, conforme as disposições do Código Penal Mágico.
 
-**Art. 154 —** A prisão em Azkaban será reservada exclusivamente aos condenados por crimes gravíssimos.
+**Art. 154 —** A prisão em Azkaban será reservada exclusivamente aos condenados por crimes gravíssimos, mediante julgamento e decisão do Wizengamot, independentemente da duração da pena.
 
 § 1º — A prisão temporária em Azkaban poderá ser determinada pelo Chefe dos Aurores, pelo Chanceler da Magia ou pelo Ministro da Magia.
 
