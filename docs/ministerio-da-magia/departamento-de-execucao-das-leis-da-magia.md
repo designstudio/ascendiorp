@@ -74,8 +74,8 @@ Compete à chefia:
 - Supervisionar investigações e detenções;
 - Administrar as atividades de registro bruxo e transportes mágicos;
 - Aplicar penalidades previstas no Código Penal Mágico;
-- Determinar condenações temporárias em Azkaban;
-- Encaminhar ao Wizengamot os processos sujeitos à prisão perpétua ou pena capital;
+- Aplicar as penalidades correspondentes aos crimes de baixa gravidade e graves;
+- Encaminhar ao Wizengamot os processos relativos aos crimes gravíssimos;
 - Supervisionar a formação dos recrutas;
 - Preservar o sigilo das informações departamentais;
 - Realizar intervenções em memórias nas hipóteses autorizadas pela legislação.
