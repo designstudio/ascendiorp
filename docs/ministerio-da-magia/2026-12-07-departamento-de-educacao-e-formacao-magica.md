@@ -52,14 +52,23 @@ Responsável pela avaliação e reconhecimento das qualificações profissionais
 - Emitir certificações de sua competência;
 - Comunicar as qualificações reconhecidas à Secretaria de Registro Bruxo.
 
-## Estrutura hierárquica
+## Estrutura Hierárquica
 
-- Chefe do Departamento;
-- Subchefe do Departamento;
-- Secretários responsáveis;
-- Coordenadores de Formação;
-- Avaliadores e Examinadores;
-- Funcionários administrativos.
+**Chefe do Departamento**
+
+Responsável pelas relações institucionais com Hogwarts, desenvolvimento de programas de formação profissional, certificações mágicas e iniciativas educacionais.
+
+**Subchefe do Departamento**
+
+Responsável por auxiliar a chefia, acompanhar os programas educacionais, processos de certificação e oportunidades de formação profissional.
+
+## Programa de Estágio Ministerial
+
+O Ministério da Magia poderá admitir estudantes do terceiro ano de Hogwarts em programas de estágio, proporcionando experiência profissional e conhecimento acerca das atividades ministeriais.
+
+Os estágios serão realizados sob supervisão do departamento responsável, respeitando as obrigações escolares e os limites de atuação dos estudantes.
+
+A participação em programas de estágio não garante ingresso definitivo nas carreiras ministeriais.
 
 ## Relação com Hogwarts
 
