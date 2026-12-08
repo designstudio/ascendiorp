@@ -94,14 +94,10 @@ Integrante em formação, responsável por desenvolver as competências necessá
 
 ## Limites de autoridade
 
-Os integrantes do Departamento de Execução das Leis da Magia possuem autoridade funcional conforme as atribuições de seus respectivos cargos.
+Os aurores devidamente habilitados possuem autonomia para aplicar as penalidades correspondentes aos crimes de baixa gravidade e graves, observadas as disposições do Código Penal Mágico.
 
-As atividades administrativas de registro bruxo e transportes mágicos serão conduzidas pelos integrantes designados pela chefia do Departamento.
+Cada auror responderá individualmente pelas penalidades aplicadas, podendo sofrer sanções funcionais ou criminais em caso de abuso de autoridade ou aplicação indevida da legislação.
 
-Os aurores deverão observar os limites de suas competências, a proporcionalidade das medidas empregadas e os procedimentos estabelecidos pela legislação.
+Nos casos de crimes gravíssimos, compete aos aurores realizar a investigação, preservar as provas, efetuar a detenção cautelar e encaminhar o processo ao Wizengamot.
 
-O Chefe dos Aurores possui competência para determinar condenações à prisão temporária em Azkaban e aplicar as multas correspondentes aos crimes gravíssimos, conforme o Código Penal Mágico.
-
-A prisão perpétua e a pena capital dependerão obrigatoriamente de julgamento pelo Wizengamot.
-
-Os recrutas exercerão suas atividades sob supervisão, não possuindo autoridade para determinar penalidades de maneira independente.
+Os recrutas exercerão suas atividades sob supervisão, não podendo aplicar penalidades de maneira independente.
