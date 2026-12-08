@@ -53,14 +53,19 @@ Responsável pela fiscalização das atividades comerciais e identificação de 
 - Fiscalizar práticas comerciais irregulares;
 - Comunicar suspeitas de atividades criminosas às autoridades competentes.
 
-## Estrutura hierárquica
+## Estrutura Hierárquica
 
-- Chefe do Departamento;
-- Subchefe do Departamento;
-- Secretários responsáveis;
-- Coordenador de Fiscalização;
-- Inspetores Comerciais;
-- Funcionários administrativos.
+**Chefe do Departamento**
+
+Responsável pela administração econômica ministerial, regulamentação comercial, concessão de licenças e supervisão das atividades do Departamento.
+
+**Subchefe do Departamento**
+
+Responsável por auxiliar a chefia, acompanhar os procedimentos administrativos e supervisionar as atividades de fiscalização.
+
+**Inspetor**
+
+Responsável pela fiscalização dos estabelecimentos comerciais, verificação de licenças, identificação de irregularidades e demais atividades administrativas atribuídas pelo Departamento.
 
 ## Relação com Gringotes
 
