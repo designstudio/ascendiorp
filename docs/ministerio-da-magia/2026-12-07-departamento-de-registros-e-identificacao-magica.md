@@ -63,15 +63,19 @@ Responsável pelo desenvolvimento de iniciativas destinadas à preservação das
 - Auxiliar no resgate de criaturas em situações de risco;
 - Identificar ameaças à preservação das espécies mágicas.
 
-## Estrutura hierárquica
+## Estrutura Hierárquica
 
-- Chefe do Departamento;
-- Subchefe do Departamento;
-- Coordenadores de Divisão;
-- Magizoologistas;
-- Pesquisadores;
-- Agentes de Conservação;
-- Assistentes.
+**Chefe do Departamento**
+
+Responsável pela administração do Departamento, coordenação das pesquisas, acompanhamento das espécies e desenvolvimento das iniciativas de conservação.
+
+**Subchefe do Departamento**
+
+Responsável por auxiliar a chefia, supervisionar as atividades de pesquisa e acompanhar as ocorrências envolvendo criaturas mágicas.
+
+**Magizoologista**
+
+Especialista responsável pelo estudo, identificação, classificação, acompanhamento e conservação das criaturas mágicas, bem como pela elaboração de orientações relacionadas ao comportamento, manejo e características das espécies.
 
 ## Limites de autoridade
 
