@@ -51,6 +51,10 @@ As relações entre o Ministério e Gringotes serão conduzidas institucionalmen
 
 ## Limites de autoridade
 
+Os integrantes do Departamento possuem autoridade funcional para fiscalizar estabelecimentos, verificar licenças, solicitar documentação comercial e aplicar as medidas administrativas expressamente autorizadas pela legislação.
+
 Nenhuma cobrança, taxa ou penalidade financeira poderá ser instituída sem fundamento em ato ministerial regularmente publicado.
 
-O Departamento não possui autoridade para realizar confiscos arbitrários, apropriar-se de bens particulares ou impor condenações criminais.
+O Departamento não poderá realizar confiscos arbitrários, apropriar-se de bens particulares ou determinar condenações criminais.
+
+Indícios de atividades criminosas deverão ser encaminhados ao Departamento de Execução das Leis da Magia.
