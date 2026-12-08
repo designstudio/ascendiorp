@@ -68,8 +68,12 @@ Especialista responsável pelo estudo, identificação, classificação, acompan
 
 ## Limites de autoridade
 
+Os integrantes do Departamento possuem autoridade funcional para exercer atividades de estudo, classificação, acompanhamento, proteção e conservação das criaturas mágicas.
+
 A criação do Departamento não implica autorização irrestrita para regulamentar a posse, criação, aquisição ou comercialização de criaturas mágicas.
 
 Eventuais restrições, licenças e obrigações dependerão de regulamentação ministerial específica.
 
-O Departamento não possui autoridade policial ou judicial em razão de suas atribuições.
+Os integrantes poderão prestar auxílio especializado aos demais departamentos em ocorrências envolvendo criaturas mágicas.
+
+A investigação de infrações criminais e a aplicação das respectivas penalidades competem às autoridades legalmente habilitadas.
