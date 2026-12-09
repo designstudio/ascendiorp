@@ -1,83 +1,87 @@
 ---
 title: Código Penal Mágico
 ---
+# Código Penal Mágico — revisão econômica
+
 O Código Penal Mágico estabelece as infrações e penalidades aplicáveis aos bruxos sujeitos à jurisdição do Ministério da Magia, complementando a Constituição Mágica e os Decretos Oficiais.
 
 ## Classificação Criminal
 
-| Classificação | Prisão | Multa, quando prevista |
-| --------------- | --------------------------- | ----------------------- |
-| Baixa Gravidade | Até 10 minutos | Até 1.500 galeões |
-| Grave | 10 a 30 minutos | 1.500 a 5.000 galeões |
-| Gravíssimo | 60 a 120 minutos em Azkaban | 10.000 a 25.000 galeões |
+| Classificação | Prisão | Multa, quando prevista | Trabalhos equivalentes |
+|---|---|---|---:|
+| Baixa Gravidade | Até 10 minutos | Até 300 galeões | Até 6 |
+| Grave | 10 a 30 minutos | 350 a 600 galeões | 7 a 12 |
+| Gravíssimo | 60 a 120 minutos em Azkaban | 750 a 1.000 galeões | 15 a 20 |
+
+Cada trabalho equivale a 50 galeões. A coluna de trabalhos expressa o custo da multa em galeões e serve como referência econômica. Restituição e reparação são calculadas separadamente.
 
 A aplicação das penalidades deverá considerar as circunstâncias, a intenção, os danos provocados e os antecedentes do condenado.
 
 ## Crimes Contra a Ordem Pública e o Ministério
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------------------------------------------------------------- |
-| CP-001 | Perturbação da ordem pública | Comprometer injustificadamente a ordem ou o funcionamento de espaços públicos e instituições. | Baixa | Até 10 minutos e 500 galeões. |
-| CP-002 | Desobediência ministerial | Descumprir deliberadamente determinação legítima de autoridade competente. | Baixa | Até 10 minutos e 1.000 galeões. |
-| CP-003 | Ocultação ilícita de identidade | Utilizar máscaras, capuzes ou disfarces para impedir deliberadamente a identificação perante autoridades, ressalvadas as atividades autorizadas. | Grave | 10 a 30 minutos e 3.000 galeões. |
-| CP-004 | Usurpação de autoridade | Apresentar-se fraudulentamente como autoridade ministerial ou utilizar indevidamente suas prerrogativas. | Grave | 10 a 30 minutos e 3.000 galeões. |
-| CP-005 | Ameaça contra autoridade | Ameaçar injustificadamente autoridade ministerial no exercício legítimo de suas funções. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-006 | Agressão contra autoridade | Agredir física ou magicamente autoridade ministerial no exercício legítimo de suas funções, ressalvada a legítima defesa. | Gravíssimo | Azkaban: 60 a 120 minutos e 15.000 galeões. |
-| CP-007 | Alta traição | Atuar deliberadamente contra a segurança e a estabilidade do governo bruxo ou colaborar com ações criminosas destinadas à sua derrubada. | Gravíssimo | Azkaban: 60 a 120 minutos e 25.000 galeões. Pena capital excepcional. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------------------------------------------------------------- | ---: |
+| CP-001 | Perturbação da ordem pública | Comprometer injustificadamente a ordem ou o funcionamento de espaços públicos e instituições. | Baixa | Até 10 minutos e 100 galeões. | 2 |
+| CP-002 | Desobediência ministerial | Descumprir deliberadamente determinação legítima de autoridade competente. | Baixa | Até 10 minutos e 200 galeões. | 4 |
+| CP-003 | Ocultação ilícita de identidade | Utilizar máscaras, capuzes ou disfarces para impedir deliberadamente a identificação perante autoridades, ressalvadas as atividades autorizadas. | Grave | 10 a 30 minutos e 450 galeões. | 9 |
+| CP-004 | Usurpação de autoridade | Apresentar-se fraudulentamente como autoridade ministerial ou utilizar indevidamente suas prerrogativas. | Grave | 10 a 30 minutos e 450 galeões. | 9 |
+| CP-005 | Ameaça contra autoridade | Ameaçar injustificadamente autoridade ministerial no exercício legítimo de suas funções. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-006 | Agressão contra autoridade | Agredir física ou magicamente autoridade ministerial no exercício legítimo de suas funções, ressalvada a legítima defesa. | Gravíssimo | Azkaban: 60 a 120 minutos e 750 galeões. | 15 |
+| CP-007 | Alta traição | Atuar deliberadamente contra a segurança e a estabilidade do governo bruxo ou colaborar com ações criminosas destinadas à sua derrubada. | Gravíssimo | Azkaban: 60 a 120 minutos e 1.000 galeões. Pena capital excepcional. | 20 |
 
 ## Crimes Contra a Vida e a Integridade
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ----------------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------- |
-| CP-008 | Uso indevido de magia | Utilizar magia de maneira injustificada, causando perturbação, constrangimento ou risco limitado. | Baixa | Até 10 minutos e 1.500 galeões. |
-| CP-009 | Agressão injustificada | Agredir, ferir ou ameaçar gravemente terceiros, inclusive mediante magia, fora das hipóteses de legítima defesa. | Grave | 10 a 30 minutos e 3.000 galeões. |
-| CP-010 | Privação ilícita de liberdade | Sequestrar, imobilizar ou restringir injustificadamente a liberdade de terceiros. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-011 | Tentativa de homicídio | Atentar deliberada e ilicitamente contra a vida de terceiros, sem consumação da morte. | Gravíssimo | Azkaban: 60 a 120 minutos e 20.000 galeões. |
-| CP-012 | Homicídio | Provocar deliberada e ilicitamente a morte de terceiros. | Gravíssimo | Azkaban: 60 a 120 minutos e 25.000 galeões. |
-| CP-013 | Tortura | Submeter deliberadamente terceiros a sofrimento físico ou mental por meios ilícitos. | Gravíssimo | Azkaban: 60 a 120 minutos e 25.000 galeões. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ----------------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------- | ---: |
+| CP-008 | Uso indevido de magia | Utilizar magia de maneira injustificada, causando perturbação, constrangimento ou risco limitado. | Baixa | Até 10 minutos e 300 galeões. | 6 |
+| CP-009 | Agressão injustificada | Agredir, ferir ou ameaçar gravemente terceiros, inclusive mediante magia, fora das hipóteses de legítima defesa. | Grave | 10 a 30 minutos e 450 galeões. | 9 |
+| CP-010 | Privação ilícita de liberdade | Sequestrar, imobilizar ou restringir injustificadamente a liberdade de terceiros. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-011 | Tentativa de homicídio | Atentar deliberada e ilicitamente contra a vida de terceiros, sem consumação da morte. | Gravíssimo | Azkaban: 60 a 120 minutos e 900 galeões. | 18 |
+| CP-012 | Homicídio | Provocar deliberada e ilicitamente a morte de terceiros. | Gravíssimo | Azkaban: 60 a 120 minutos e 1.000 galeões. | 20 |
+| CP-013 | Tortura | Submeter deliberadamente terceiros a sofrimento físico ou mental por meios ilícitos. | Gravíssimo | Azkaban: 60 a 120 minutos e 1.000 galeões. | 20 |
 
 A legítima defesa própria ou de terceiros, quando necessária e proporcional, não constitui crime.
 
 ## Artes das Trevas e Magias Proibidas
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ---------------------------- | --------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------- |
-| CP-014 | Maldições Imperdoáveis | Utilizar Imperio, Crucio ou Avada Kedavra. | Gravíssimo | Prisão perpétua em Azkaban ou pena capital excepcional. |
-| CP-015 | Rituais e práticas proibidas | Criar Horcruxes, produzir Inferi para fins criminosos, realizar sacrifícios humanos ou praticar tortura ritualística. | Gravíssimo | Prisão perpétua em Azkaban ou pena capital excepcional. |
-| CP-016 | Magia de destruição extrema | Executar práticas mágicas proibidas que representem ameaça extrema à vida ou à segurança coletiva. | Gravíssimo | Azkaban: 60 a 120 minutos e 20.000 galeões. |
-| CP-017 | Uso ilícito de artefatos | Possuir, utilizar ou comercializar clandestinamente artefatos expressamente proibidos ou restritos. | Grave | 10 a 30 minutos, 5.000 galeões e apreensão do artefato. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ---------------------------- | --------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------- | ---: |
+| CP-014 | Maldições Imperdoáveis | Utilizar Imperio, Crucio ou Avada Kedavra. | Gravíssimo | Prisão perpétua em Azkaban ou pena capital excepcional. | — |
+| CP-015 | Rituais e práticas proibidas | Criar Horcruxes, produzir Inferi para fins criminosos, realizar sacrifícios humanos ou praticar tortura ritualística. | Gravíssimo | Prisão perpétua em Azkaban ou pena capital excepcional. | — |
+| CP-016 | Magia de destruição extrema | Executar práticas mágicas proibidas que representem ameaça extrema à vida ou à segurança coletiva. | Gravíssimo | Azkaban: 60 a 120 minutos e 900 galeões. | 18 |
+| CP-017 | Uso ilícito de artefatos | Possuir, utilizar ou comercializar clandestinamente artefatos expressamente proibidos ou restritos. | Grave | 10 a 30 minutos, 600 galeões e apreensão do artefato. | 12 |
 
 ## Poções, Memória e Identidade
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------- |
-| CP-018 | Uso criminoso de poções | Administrar poções, venenos ou substâncias com a finalidade ilícita de causar danos, manipular sentimentos ou comprometer a vontade de terceiros. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-019 | Manipulação ilícita da mente | Utilizar indevidamente Obliviate, Legilimência, Veritaserum ou outros recursos destinados à manipulação de memórias, consciência ou informações. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-020 | Manipulação extrema de memórias | Alterar memórias para ocultar crimes gravíssimos, forjar acusações dessa natureza ou comprometer gravemente a identidade de terceiros. | Gravíssimo | Azkaban: 60 a 120 minutos e 20.000 galeões. |
-| CP-021 | Fraude de identidade | Assumir fraudulentamente a identidade de terceiros mediante Polissuco, Transfiguração, documentos falsos ou outros recursos. | Grave | 10 a 30 minutos e 5.000 galeões. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------- | ---: |
+| CP-018 | Uso criminoso de poções | Administrar poções, venenos ou substâncias com a finalidade ilícita de causar danos, manipular sentimentos ou comprometer a vontade de terceiros. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-019 | Manipulação ilícita da mente | Utilizar indevidamente Obliviate, Legilimência, Veritaserum ou outros recursos destinados à manipulação de memórias, consciência ou informações. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-020 | Manipulação extrema de memórias | Alterar memórias para ocultar crimes gravíssimos, forjar acusações dessa natureza ou comprometer gravemente a identidade de terceiros. | Gravíssimo | Azkaban: 60 a 120 minutos e 900 galeões. | 18 |
+| CP-021 | Fraude de identidade | Assumir fraudulentamente a identidade de terceiros mediante Polissuco, Transfiguração, documentos falsos ou outros recursos. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
 
 As intervenções em memórias legalmente autorizadas pelo Ministério não constituem infração.
 
 ## Crimes Contra o Patrimônio e a Economia
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | --------- | ----------------------------------------------------------- |
-| CP-022 | Furto | Apropriar-se indevidamente de bens pertencentes a terceiros, sem violência ou ameaça. | Grave | 10 a 30 minutos, 1.500 galeões e restituição. |
-| CP-023 | Roubo | Apropriar-se de bens pertencentes a terceiros mediante violência, ameaça ou coerção. | Grave | 10 a 30 minutos, 5.000 galeões e restituição. |
-| CP-024 | Dano ao patrimônio | Danificar deliberadamente propriedade pública ou privada. | Grave | 10 a 30 minutos, 3.000 galeões e reparação. |
-| CP-025 | Fraude comercial e documental | Obter vantagens ilícitas mediante fraudes comerciais, falsificação de documentos, adulteração de produtos ou registros oficiais. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-026 | Atividade comercial irregular | Exercer atividade expressamente regulamentada sem autorização ou licença obrigatória. | Baixa | Até 1.500 galeões e suspensão da atividade, quando cabível. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | --------- | ----------------------------------------------------------- | ---: |
+| CP-022 | Furto | Apropriar-se indevidamente de bens pertencentes a terceiros, sem violência ou ameaça. | Grave | 10 a 30 minutos, 350 galeões e restituição. | 7 |
+| CP-023 | Roubo | Apropriar-se de bens pertencentes a terceiros mediante violência, ameaça ou coerção. | Grave | 10 a 30 minutos, 600 galeões e restituição. | 12 |
+| CP-024 | Dano ao patrimônio | Danificar deliberadamente propriedade pública ou privada. | Grave | 10 a 30 minutos, 450 galeões e reparação. | 9 |
+| CP-025 | Fraude comercial e documental | Obter vantagens ilícitas mediante fraudes comerciais, falsificação de documentos, adulteração de produtos ou registros oficiais. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-026 | Atividade comercial irregular | Exercer atividade expressamente regulamentada sem autorização ou licença obrigatória. | Baixa | Até 300 galeões e suspensão da atividade, quando cabível. | 6 |
 
 ## Sigilo, Registros e Regulamentações Mágicas
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------- |
-| CP-027 | Violação do sigilo mágico | Revelar deliberadamente ou expor de maneira imprudente a existência do mundo mágico a trouxas não autorizados. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-028 | Violação extrema do sigilo mágico | Provocar deliberadamente exposição que represente ameaça excepcional à comunidade bruxa. | Gravíssimo | Azkaban: 60 a 120 minutos e 15.000 galeões. |
-| CP-029 | Exercício de habilidade não regulamentada | Praticar Animagia, Aparatação ou outra atividade sujeita a registro obrigatório sem a devida habilitação. | Baixa | Até 10 minutos e 1.500 galeões. |
-| CP-030 | Uso ilícito de transporte mágico | Utilizar transportes mágicos para violar áreas protegidas ou facilitar atividades criminosas. | Grave | 10 a 30 minutos e 3.000 galeões. |
-| CP-031 | Irregularidade envolvendo criaturas mágicas | Capturar, transportar ou comercializar criaturas em desacordo com regulamentação específica, ou utilizá-las deliberadamente para fins criminosos. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-032 | Exposição ilícita de estudantes | Coagir estudantes a atividades criminosas ou submetê-los deliberadamente a sofrimento, violência ou perigo injustificado. | Grave | 10 a 30 minutos e 5.000 galeões. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------- | ---: |
+| CP-027 | Violação do sigilo mágico | Revelar deliberadamente ou expor de maneira imprudente a existência do mundo mágico a trouxas não autorizados. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-028 | Violação extrema do sigilo mágico | Provocar deliberadamente exposição que represente ameaça excepcional à comunidade bruxa. | Gravíssimo | Azkaban: 60 a 120 minutos e 750 galeões. | 15 |
+| CP-029 | Exercício de habilidade não regulamentada | Praticar Animagia, Aparatação ou outra atividade sujeita a registro obrigatório sem a devida habilitação. | Baixa | Até 10 minutos e 300 galeões. | 6 |
+| CP-030 | Uso ilícito de transporte mágico | Utilizar transportes mágicos para violar áreas protegidas ou facilitar atividades criminosas. | Grave | 10 a 30 minutos e 450 galeões. | 9 |
+| CP-031 | Irregularidade envolvendo criaturas mágicas | Capturar, transportar ou comercializar criaturas em desacordo com regulamentação específica, ou utilizá-las deliberadamente para fins criminosos. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-032 | Exposição ilícita de estudantes | Coagir estudantes a atividades criminosas ou submetê-los deliberadamente a sofrimento, violência ou perigo injustificado. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
 
 As infrações exclusivamente disciplinares de Hogwarts serão apreciadas pelas autoridades escolares.
 
@@ -85,14 +89,14 @@ A condição de estudante não torna ilícito o exercício da magia.
 
 ## Crimes Contra a Justiça e Integridade Ministerial
 
-| Código | Crime | Descrição | Gravidade | Penalidade |
-| ------ | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------------------------- |
-| CP-033 | Obstrução da justiça | Ocultar informações de comunicação obrigatória, destruir provas, prestar falso testemunho, apresentar denúncia deliberadamente falsa, intimidar testemunhas ou comprometer investigações legítimas. | Grave | 10 a 30 minutos e 5.000 galeões. |
-| CP-034 | Resistência e fuga | Resistir à detenção legítima, fugir de custódia ou auxiliar deliberadamente a fuga de indivíduo procurado ou detido. | Grave | 10 a 30 minutos e 3.000 galeões. |
-| CP-035 | Abuso de autoridade | Utilizar indevidamente cargo ministerial para perseguir, constranger, deter ou prejudicar terceiros. | Grave | 10 a 30 minutos, 5.000 galeões e sanção funcional. |
-| CP-036 | Corrupção ministerial | Praticar suborno, extorsão, favorecimento criminoso ou obter vantagens ilícitas mediante função ministerial. | Grave | 10 a 30 minutos, 5.000 galeões e sanção funcional. |
-| CP-037 | Violação de sigilo funcional | Divulgar deliberadamente informações ministeriais protegidas, sem autorização legítima. | Grave | 10 a 30 minutos, 5.000 galeões e sanção funcional. |
-| CP-038 | Sabotagem ministerial | Comprometer deliberadamente operações ou instituições ministeriais, provocando ameaça extrema à segurança da comunidade bruxa. | Gravíssimo | Azkaban: 60 a 120 minutos, 25.000 galeões e exoneração, quando aplicável. |
+| Código | Crime | Descrição | Gravidade | Penalidade | Trabalhos equivalentes |
+| ------ | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------------------------- | ---: |
+| CP-033 | Obstrução da justiça | Ocultar informações de comunicação obrigatória, destruir provas, prestar falso testemunho, apresentar denúncia deliberadamente falsa, intimidar testemunhas ou comprometer investigações legítimas. | Grave | 10 a 30 minutos e 600 galeões. | 12 |
+| CP-034 | Resistência e fuga | Resistir à detenção legítima, fugir de custódia ou auxiliar deliberadamente a fuga de indivíduo procurado ou detido. | Grave | 10 a 30 minutos e 450 galeões. | 9 |
+| CP-035 | Abuso de autoridade | Utilizar indevidamente cargo ministerial para perseguir, constranger, deter ou prejudicar terceiros. | Grave | 10 a 30 minutos, 600 galeões e sanção funcional. | 12 |
+| CP-036 | Corrupção ministerial | Praticar suborno, extorsão, favorecimento criminoso ou obter vantagens ilícitas mediante função ministerial. | Grave | 10 a 30 minutos, 600 galeões e sanção funcional. | 12 |
+| CP-037 | Violação de sigilo funcional | Divulgar deliberadamente informações ministeriais protegidas, sem autorização legítima. | Grave | 10 a 30 minutos, 600 galeões e sanção funcional. | 12 |
+| CP-038 | Sabotagem ministerial | Comprometer deliberadamente operações ou instituições ministeriais, provocando ameaça extrema à segurança da comunidade bruxa. | Gravíssimo | Azkaban: 60 a 120 minutos, 1.000 galeões e exoneração, quando aplicável. | 20 |
 
 ## Aplicação das Penalidades
 
